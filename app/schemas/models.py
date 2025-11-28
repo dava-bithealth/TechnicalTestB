@@ -18,7 +18,7 @@ class AddDocumentResponse(BaseModel):
     status: str
 
 class StatusResponse(BaseModel):
-    storage_type: str
+    qdrant_ready: bool
     doc_count: int
     graph_ready: bool
 

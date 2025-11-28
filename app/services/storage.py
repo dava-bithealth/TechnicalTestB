@@ -94,6 +94,6 @@ class StorageService:
                 qdrant_count = -1 
                 
         return {
-            "type": "Qdrant" if self.use_qdrant else "Memory",
+            "qdrant_ready": self.use_qdrant,
             "count": qdrant_count if self.use_qdrant else len(self.memory_docs)
         }

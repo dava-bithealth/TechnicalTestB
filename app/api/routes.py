@@ -71,7 +71,7 @@ def status(
 ):
     st = storage.get_status()
     return StatusResponse(
-        storage_type=st["type"],
+        qdrant_ready=st["qdrant_ready"],
         doc_count=st["count"],
         graph_ready=workflow is not None
     )
